@@ -18,6 +18,8 @@ sufficiently large logarithmic degree, with the manuscript, LaTeX source,
 **Current version:** v1.1-preprint · DOI
 [10.5281/zenodo.23289935](https://doi.org/10.5281/zenodo.23289935).
 
+**Follow-up preprint** · [The sharp degree criterion for the circular law with independent row slices](https://gxh2932.github.io/sharp-circular-law/) gives the exact criterion at all densities. In the sparse regime any degree tending to infinity suffices. [Repository and Lean proofs](https://github.com/gxh2932/sharp-circular-law)
+
 ## Abstract
 
 Let $M_n$ be an $n \times n$ random zero–one matrix with independent rows, each
