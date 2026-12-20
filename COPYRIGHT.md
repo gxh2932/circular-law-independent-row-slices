@@ -14,28 +14,32 @@ and [`formalization/NOTICE`](formalization/NOTICE) for its scope and notice.
 Third-party dependencies and other third-party material remain subject to their
 respective licenses and notices.
 
-## Manuscript
+## Manuscript and documentation
 
-The manuscript, including `main.tex`, `sections/`, and `paper.pdf`, is licensed
-under the **Creative Commons Attribution 4.0 International License
-(CC BY 4.0)**. Griffin P. Hurt retains copyright. See
-[`LICENSE-MANUSCRIPT`](LICENSE-MANUSCRIPT) for the full license and the
-[license summary](https://creativecommons.org/licenses/by/4.0/).
+Griffin P. Hurt licenses the following original material under the
+[Creative Commons Attribution 4.0 International License](LICENSE-MANUSCRIPT)
+([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
-This license permits sharing and adaptation, including commercial reuse,
-subject to its terms: give appropriate credit, link to the license, and
-indicate changes. It does not imply endorsement. The required conditions,
-exceptions, and disclaimers are set out in the full license.
+- The manuscript PDF, `main.tex` and the LaTeX sources in `sections/`.
+- The proof guides, explanatory examples, statement reviews, correction
+  notes, dependency guide and development history in the Markdown files
+  published under `formalization/` for this paper.
+- The READMEs, revision notes, original explanatory text on the research
+  page and explanatory material in `formalization/paper-coverage.json`.
 
-Copyright does not extend to the mathematical ideas, facts, or methods
-themselves. Any protection of their expression is subject to applicable
-copyright law and its limitations and exceptions.
+The same permission covers copies of this documentation in the
+[Zenodo v1.1 source archive](https://doi.org/10.5281/zenodo.23289935),
+including its version note. It supersedes earlier all-rights-reserved
+wording for these materials. The code and configuration keep the
+Apache 2.0 terms above, including code excerpts in the documentation.
+
+You may share and adapt the covered material, including for commercial use.
+Credit Griffin P. Hurt, link to the license and indicate changes. See the
+[license text](LICENSE-MANUSCRIPT) for the full terms. No endorsement is implied.
+The grant applies only to rights the author holds. It places no restrictions
+on mathematical ideas, facts or methods.
 
 ## Other material
 
-Repository material outside the Apache-licensed files and the CC BY-licensed
-manuscript identified above retains its existing copyright, with all rights
-reserved unless expressly licensed otherwise. No additional license is granted
-for that material except as permitted by applicable law or with the copyright
-holder's prior written permission. Third-party material retains its respective
-licenses and notices.
+All rights are reserved for other original material unless separately
+licensed. Third-party content and dependencies retain their own terms.

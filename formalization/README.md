@@ -11,9 +11,10 @@ audit, strict completion check, and eight integrity tests pass locally.
 The Lean sources, verification and audit scripts, and Lean package configuration
 are licensed under the [Apache License, Version 2.0](LICENSE). See [NOTICE](NOTICE)
 for the exact file scope. Third-party dependencies retain their respective
-licenses. The manuscript and its LaTeX sources are separately licensed under
-[CC BY 4.0](../LICENSE-MANUSCRIPT). See [COPYRIGHT.md](../COPYRIGHT.md) for the
-terms for other repository material.
+licenses. The manuscript, proof guides, explanatory examples and other
+original documentation for this paper are licensed under
+[CC BY 4.0](../LICENSE-MANUSCRIPT). See [COPYRIGHT.md](../COPYRIGHT.md)
+for the scope of each license.
 
 ## Main theorem and models
 

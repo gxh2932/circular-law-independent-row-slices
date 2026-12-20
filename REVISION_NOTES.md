@@ -69,3 +69,11 @@ The mathematical content and all 29 statement-to-proof mappings are unchanged.
 The Zenodo record's license metadata states these grants for its deposited
 files, superseding the older blanket copyright notice for those materials
 in the source archive.
+
+## December 20, 2026 documentation license
+
+The author extends [CC BY 4.0](LICENSE-MANUSCRIPT) to the original proof
+guides, explanatory examples and supporting documentation for this paper,
+including the copies in the v1.1 deposit. See [COPYRIGHT.md](COPYRIGHT.md)
+for the covered material. The manuscript, proofs and Apache 2.0 code
+license are unchanged.

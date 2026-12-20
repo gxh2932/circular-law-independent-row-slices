@@ -106,6 +106,7 @@ The Lean sources, verification scripts, and Lean package configuration are
 licensed under [Apache 2.0](formalization/LICENSE). See
 [`formalization/NOTICE`](formalization/NOTICE) for the exact scope.
 
-The manuscript and its LaTeX sources are licensed under
-[CC BY 4.0](LICENSE-MANUSCRIPT), with copyright retained by Griffin P. Hurt.
-See [`COPYRIGHT.md`](COPYRIGHT.md) for the repository's license scopes.
+The manuscript, proof guides, explanatory examples and other original
+documentation are available under [CC BY 4.0](LICENSE-MANUSCRIPT).
+You are welcome to use them in teaching, check the arguments and build
+on the results. See [COPYRIGHT.md](COPYRIGHT.md) for the scope of each license.
